@@ -303,9 +303,25 @@ import v1 from "@/assets/new/ref1.mp4.asset.json";
 import v2 from "@/assets/new/ref2.mp4.asset.json";
 import p1 from "@/assets/new/ref1.jpg.asset.json";
 import p2 from "@/assets/new/ref2-wide.jpg.asset.json";
+import newRef1 from "@/assets/references/client-reference-01.mp4.asset.json";
+import newRef1Poster from "@/assets/references/client-reference-01-poster.jpg.asset.json";
+import newRef1Captions from "@/assets/references/client-reference-01.vtt.asset.json";
+import newRef2 from "@/assets/references/client-reference-02.mp4.asset.json";
+import newRef2Poster from "@/assets/references/client-reference-02-poster.jpg.asset.json";
+import newRef2Captions from "@/assets/references/client-reference-02.vtt.asset.json";
+import newRef3 from "@/assets/references/client-reference-03.mp4.asset.json";
+import newRef3Poster from "@/assets/references/client-reference-03-poster.jpg.asset.json";
+import newRef3Captions from "@/assets/references/client-reference-03.vtt.asset.json";
+import newRef4 from "@/assets/references/client-reference-04.mp4.asset.json";
+import newRef4Poster from "@/assets/references/client-reference-04-poster.jpg.asset.json";
+import newRef4Captions from "@/assets/references/client-reference-04.vtt.asset.json";
 
 export const REFERENCES = [
   { src: v3.url, poster: p3.url, captions: c3.url, name: "Sarah White", country: "Australia", flag: "🇦🇺", website: "scarvesaustralia.com.au", industry: "Ecommerce · SEO", service: "SEO & CRO · 6 months" },
+  { src: newRef1.url, poster: newRef1Poster.url, captions: newRef1Captions.url, name: "Client Reference", country: "Verified client", flag: "⭐", industry: "Ecommerce · Website", service: "Store tools & website support" },
+  { src: newRef2.url, poster: newRef2Poster.url, captions: newRef2Captions.url, name: "Carolyn", country: "Verified client", flag: "⭐", industry: "Shopify · Store Design", service: "Shopify website design" },
+  { src: newRef3.url, poster: newRef3Poster.url, captions: newRef3Captions.url, name: "Yolanda", business: "Posh Pixie Fashion", country: "Verified client", flag: "⭐", industry: "Ecommerce · Fashion", service: "Shopify store support" },
+  { src: newRef4.url, poster: newRef4Poster.url, captions: newRef4Captions.url, name: "Client Reference", country: "Verified client", flag: "⭐", industry: "Shopify · SEO", service: "Shopify website design & SEO" },
   { src: v1.url, poster: p1.url, name: "Client Reference", country: "Verified client", flag: "⭐", industry: "Ecommerce", service: "Ecommerce Growth" },
   { src: v2.url, poster: p2.url, name: "Client Reference", country: "Verified client", flag: "⭐", industry: "Ecommerce", service: "Ecommerce Growth" },
 ];
