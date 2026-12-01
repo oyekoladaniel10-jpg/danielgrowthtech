@@ -315,6 +315,9 @@ import newRef3Captions from "@/assets/references/client-reference-03.vtt.asset.j
 import newRef4 from "@/assets/references/client-reference-04.mp4.asset.json";
 import newRef4Poster from "@/assets/references/client-reference-04-poster.jpg.asset.json";
 import newRef4Captions from "@/assets/references/client-reference-04.vtt.asset.json";
+import sinanVideo from "@/assets/references/sinan.mp4.asset.json";
+import sinanPoster from "@/assets/references/sinan-poster.jpg.asset.json";
+import sinanCaptions from "@/assets/references/sinan.vtt.asset.json";
 
 export const REFERENCES = [
   { src: v3.url, poster: p3.url, captions: c3.url, name: "Sarah White", country: "Australia", flag: "🇦🇺", website: "scarvesaustralia.com.au", industry: "Ecommerce · SEO", service: "SEO & CRO · 6 months" },
@@ -322,6 +325,7 @@ export const REFERENCES = [
   { src: newRef2.url, poster: newRef2Poster.url, captions: newRef2Captions.url, name: "Carolyn", country: "Verified client", flag: "⭐", industry: "Shopify · Store Design", service: "Shopify website design" },
   { src: newRef3.url, poster: newRef3Poster.url, captions: newRef3Captions.url, name: "Yolanda", business: "Posh Pixie Fashion", country: "Verified client", flag: "⭐", industry: "Ecommerce · Fashion", service: "Shopify store support" },
   { src: newRef4.url, poster: newRef4Poster.url, captions: newRef4Captions.url, name: "Client Reference", country: "Verified client", flag: "⭐", industry: "Shopify · SEO", service: "Shopify website design & SEO" },
+  { src: sinanVideo.url, poster: sinanPoster.url, captions: sinanCaptions.url, name: "Sinan", country: "Verified client", flag: "⭐", industry: "Client Reference", service: "Professional collaboration" },
   { src: v1.url, poster: p1.url, name: "Client Reference", country: "Verified client", flag: "⭐", industry: "Ecommerce", service: "Ecommerce Growth" },
   { src: v2.url, poster: p2.url, name: "Client Reference", country: "Verified client", flag: "⭐", industry: "Ecommerce", service: "Ecommerce Growth" },
 ];
